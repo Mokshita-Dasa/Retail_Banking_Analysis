@@ -1,0 +1,12 @@
+
+customer_id,customer_name,age,gender,city
+1,Arun,28,Male,Bengaluru
+2,Priya,32,Female,Chennai
+3,Rahul,45,Male,Hyderabad
+4,Anjali,26,Female,Mumbai
+5,Karthik,38,Male,Pune
+6,Divya,30,Female,Bengaluru
+7,Vikram,50,Male,Chennai
+8, Sneha,35,Female,Hyderabad
+9,Manoj,42,Male,Mumbai
+10,Neha,29,Female,Pune

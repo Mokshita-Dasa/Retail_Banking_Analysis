@@ -1,0 +1,12 @@
+
+score_id,customer_id,credit_score,credit_category
+1,1,750,Good
+2,2,820,Excellent
+3,3,680,Fair
+4,4,550,Poor
+5,5,790,Good
+6,6,720,Good
+7,7,580,Poor
+8,8,700,Fair
+9,9,560,Poor
+10,10,810,Excellent

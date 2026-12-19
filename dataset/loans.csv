@@ -1,0 +1,12 @@
+
+loan_id,customer_id,loan_type,loan_amount,interest_rate,loan_status
+101,1,Personal,200000,12.5,Approved
+102,2,Home,1500000,8.5,Approved
+103,3,Car,500000,9.5,Approved
+104,4,Personal,100000,13.0,Rejected
+105,5,Home,2000000,8.0,Approved
+106,6,Education,300000,7.5,Approved
+107,7,Personal,400000,14.0,Defaulted
+108,8,Car,600000,10.0,Approved
+109,9,Home,1800000,8.5,Defaulted
+110,10,Education,250000,7.0,Approved

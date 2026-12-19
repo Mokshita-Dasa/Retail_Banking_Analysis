@@ -1,0 +1,12 @@
+
+income_id,customer_id,monthly_income,employment_type,years_employed
+1,1,45000,Private,3
+2,2,85000,Government,7
+3,3,60000,Private,10
+4,4,25000,Self-Employed,1
+5,5,100000,Business,12
+6,6,55000,Private,4
+7,7,40000,Private,15
+8,8,50000,Government,6
+9,9,35000,Self-Employed,8
+10,10,75000,Private,5
