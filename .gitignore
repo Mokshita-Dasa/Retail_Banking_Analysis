@@ -1,6 +1,5 @@
 # Database credentials
 .env
-python/db_connection.py
 
 # Python files
 __pycache__/
